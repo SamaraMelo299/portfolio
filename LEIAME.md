@@ -11,11 +11,10 @@ Site estático (HTML, CSS e JavaScript num único index.html). Não precisa de b
 ## Testar no computador
 Na pasta do site, rode `python -m http.server 8000` e abra http://localhost:8000
 
-## Publicar no GitHub Pages (quando decidir)
-1. Envie todos os arquivos desta pasta para a raiz do repositório portfolio-pessoal.
-2. No GitHub: Settings > Pages > Deploy from a branch > main / (root).
-3. O endereço fica https://samaramelo299.github.io/portfolio-pessoal/
+## Publicação no GitHub Pages
+- Repositório portfolio, ramo main, pasta raiz (Settings > Pages > Deploy from a branch > main / (root)).
+- Endereço: https://samaramelo299.github.io/portfolio/
 
 ## Atenção
 - O PDF do currículo traz telefone e bairro; com o site público, quem baixar verá esses dados.
-- As tags canonical/og já apontam para o endereço do GitHub Pages; troque se usar outro domínio.
+- As tags canonical, og, twitter e o JSON-LD apontam para https://samaramelo299.github.io/portfolio/; troque se usar outro domínio.
